@@ -1,6 +1,6 @@
 {
-  "ultima_actualizacion": "30/11/2026 23:54 UTC",
-  "total": 105,
+  "ultima_actualizacion": "02/12/2026 08:27 UTC",
+  "total": 111,
   "actas": [
     {
       "id": "0268392a3a13",
@@ -179,6 +179,28 @@
       "sha256": "ad6b63298ad3b465a87465f32a34ac088e0df41b8a0f43c9d68ad30f0f309fbb"
     },
     {
+      "id": "3ae49781ddda",
+      "titulo": "Acta Paritaria 24 07 2024 1",
+      "categoria": "Paritarias",
+      "fecha": "24/07/2024",
+      "fecha_iso": "2024-07-24",
+      "anio": "2024",
+      "archivo": "2024-07-24-acta-paritaria-24-07-2024-1.pdf",
+      "url": "https://organizacionupcnanses-hub.github.io/actas-paritarias-anses/pdfs/2024-07-24-acta-paritaria-24-07-2024-1.pdf",
+      "sha256": "3ae49781ddda7df0a974f30c34fadeaea5335e0fcd1d27978bc1a3d1215b0d49"
+    },
+    {
+      "id": "cd0848f1dae3",
+      "titulo": "Acta Complementaria 24 07 2024 1",
+      "categoria": "Paritarias",
+      "fecha": "24/07/2024",
+      "fecha_iso": "2024-07-24",
+      "anio": "2024",
+      "archivo": "2024-07-24-acta-complementaria-24-07-2024-1.pdf",
+      "url": "https://organizacionupcnanses-hub.github.io/actas-paritarias-anses/pdfs/2024-07-24-acta-complementaria-24-07-2024-1.pdf",
+      "sha256": "cd0848f1dae39b8c71583b427e0f2cd8821374ce363e0bf2de2051584ea53a3b"
+    },
+    {
       "id": "53d019bd0a56",
       "titulo": "Complementaria",
       "categoria": "Paritarias",
@@ -232,6 +254,50 @@
       "archivo": "2024-06-25-acta-audiencia-anses-25-06-24.pdf",
       "url": "https://organizacionupcnanses-hub.github.io/actas-paritarias-anses/pdfs/2024-06-25-acta-audiencia-anses-25-06-24.pdf",
       "sha256": "ca555ab36583e3148ce78fa1e14d1e6c4235579faa5856f7116b3cff1bdbd6ec"
+    },
+    {
+      "id": "3db06f53674e",
+      "titulo": "Acta Paritaria 22 04 2024",
+      "categoria": "Paritarias",
+      "fecha": "22/04/2024",
+      "fecha_iso": "2024-04-22",
+      "anio": "2024",
+      "archivo": "2024-04-22-acta-paritaria-22-04-2024.pdf",
+      "url": "https://organizacionupcnanses-hub.github.io/actas-paritarias-anses/pdfs/2024-04-22-acta-paritaria-22-04-2024.pdf",
+      "sha256": "3db06f53674e4bbe0545fe69c80e59e266aac17b845368c9c0d1180ee404287c"
+    },
+    {
+      "id": "a0e8d04eb614",
+      "titulo": "Acta Complementaria 22 04 2024",
+      "categoria": "Paritarias",
+      "fecha": "22/04/2024",
+      "fecha_iso": "2024-04-22",
+      "anio": "2024",
+      "archivo": "2024-04-22-acta-complementaria-22-04-2024.pdf",
+      "url": "https://organizacionupcnanses-hub.github.io/actas-paritarias-anses/pdfs/2024-04-22-acta-complementaria-22-04-2024.pdf",
+      "sha256": "a0e8d04eb614bbd688bd4a639f3b41aa0b0270e3e484930946f4c07b6e8c958e"
+    },
+    {
+      "id": "daad275484ef",
+      "titulo": "Acta Paritaria 20 02 2024",
+      "categoria": "Paritarias",
+      "fecha": "20/02/2024",
+      "fecha_iso": "2024-02-20",
+      "anio": "2024",
+      "archivo": "2024-02-20-acta-paritaria-20-02-2024.pdf",
+      "url": "https://organizacionupcnanses-hub.github.io/actas-paritarias-anses/pdfs/2024-02-20-acta-paritaria-20-02-2024.pdf",
+      "sha256": "daad275484ef30d9587f41d2fe66227aca10b3925c4299ee308c58ca055a6135"
+    },
+    {
+      "id": "45d4e3562f3f",
+      "titulo": "Acta Complementaria 20 02 2024",
+      "categoria": "Paritarias",
+      "fecha": "20/02/2024",
+      "fecha_iso": "2024-02-20",
+      "anio": "2024",
+      "archivo": "2024-02-20-acta-complementaria-20-02-2024.pdf",
+      "url": "https://organizacionupcnanses-hub.github.io/actas-paritarias-anses/pdfs/2024-02-20-acta-complementaria-20-02-2024.pdf",
+      "sha256": "45d4e3562f3fe5c043f3526e551e1b3379dcb02885f6824088835b81a8e79c92"
     },
     {
       "id": "3a34d48dac5b",
