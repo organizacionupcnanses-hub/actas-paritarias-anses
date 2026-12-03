@@ -1,6 +1,6 @@
 {
-  "ultima_actualizacion": "02/12/2026 08:27 UTC",
-  "total": 111,
+  "ultima_actualizacion": "03/12/2026 13:05 UTC",
+  "total": 116,
   "actas": [
     {
       "id": "0268392a3a13",
@@ -630,6 +630,17 @@
       "sha256": "deed4a0a4216ad68275a182a1d866853579a94cb4523a0732d81252879b8d1f3"
     },
     {
+      "id": "61294cbaa9d4",
+      "titulo": "Acta Complementaria 12 11 21",
+      "categoria": "Paritarias",
+      "fecha": "12/11/2021",
+      "fecha_iso": "2021-11-12",
+      "anio": "2021",
+      "archivo": "2021-11-12-acta-complementaria-12-11-21.pdf",
+      "url": "https://organizacionupcnanses-hub.github.io/actas-paritarias-anses/pdfs/2021-11-12-acta-complementaria-12-11-21.pdf",
+      "sha256": "61294cbaa9d40e5a866726631910db2d9d6124b2b2da5988e001cf3a63ec7370"
+    },
+    {
       "id": "8c6effef7993",
       "titulo": "Acta Paritaria 16 06 2021",
       "categoria": "Paritarias",
@@ -639,6 +650,17 @@
       "archivo": "2021-06-16-acta-paritaria-16-06-2021.pdf",
       "url": "https://organizacionupcnanses-hub.github.io/actas-paritarias-anses/pdfs/2021-06-16-acta-paritaria-16-06-2021.pdf",
       "sha256": "8c6effef79939f34fa3a7a031416c6a125055c031d718695ea91be8b3f5fce8b"
+    },
+    {
+      "id": "9ccb674bc8e6",
+      "titulo": "Acta Complementaria 16 06 21",
+      "categoria": "Paritarias",
+      "fecha": "16/06/2021",
+      "fecha_iso": "2021-06-16",
+      "anio": "2021",
+      "archivo": "2021-06-16-acta-complementaria-16-06-21.pdf",
+      "url": "https://organizacionupcnanses-hub.github.io/actas-paritarias-anses/pdfs/2021-06-16-acta-complementaria-16-06-21.pdf",
+      "sha256": "9ccb674bc8e6659a07b992eadee6f790f6a66736467532a3a2c35600ca83a469"
     },
     {
       "id": "fb1754f12cd9",
@@ -738,6 +760,17 @@
       "archivo": "2020-10-16-acta-complementaria-16-10-20.pdf",
       "url": "https://organizacionupcnanses-hub.github.io/actas-paritarias-anses/pdfs/2020-10-16-acta-complementaria-16-10-20.pdf",
       "sha256": "cb1770c8f6c9ecfa51ad98c59e0d090bb1448016ceb148689df3945a87aedf8d"
+    },
+    {
+      "id": "0b7eb8626fe7",
+      "titulo": "Acta Complementaria 16 10 20",
+      "categoria": "Paritarias",
+      "fecha": "16/10/2020",
+      "fecha_iso": "2020-10-16",
+      "anio": "2020",
+      "archivo": "2020-10-16-acta-complementaria-16-10-20-2.pdf",
+      "url": "https://organizacionupcnanses-hub.github.io/actas-paritarias-anses/pdfs/2020-10-16-acta-complementaria-16-10-20-2.pdf",
+      "sha256": "0b7eb8626fe74a220ac56c8f2b2fb24f3b145c641078ca64b8f6ac2ce4bf9c86"
     },
     {
       "id": "27db284f1d0f",
@@ -1024,6 +1057,28 @@
       "archivo": "2019-06-05-acta-cymat-5-6-2019.pdf",
       "url": "https://organizacionupcnanses-hub.github.io/actas-paritarias-anses/pdfs/2019-06-05-acta-cymat-5-6-2019.pdf",
       "sha256": "cefd885e5194893954b9e0a9738617c2b3411c1456a0ab2e2015004e1855dbec"
+    },
+    {
+      "id": "edb1d5ca3ec2",
+      "titulo": "Acta Paritaria 04 06 19",
+      "categoria": "Paritarias",
+      "fecha": "04/06/2019",
+      "fecha_iso": "2019-06-04",
+      "anio": "2019",
+      "archivo": "2019-06-04-acta-paritaria-04-06-19.pdf",
+      "url": "https://organizacionupcnanses-hub.github.io/actas-paritarias-anses/pdfs/2019-06-04-acta-paritaria-04-06-19.pdf",
+      "sha256": "edb1d5ca3ec20c777370f96ccc99e3503bbfb9f410b548a6fcc434bac1820283"
+    },
+    {
+      "id": "dd40817d02a9",
+      "titulo": "Acta Complementaria 04 06 19",
+      "categoria": "Paritarias",
+      "fecha": "04/06/2019",
+      "fecha_iso": "2019-06-04",
+      "anio": "2019",
+      "archivo": "2019-06-04-acta-complementaria-04-06-19.pdf",
+      "url": "https://organizacionupcnanses-hub.github.io/actas-paritarias-anses/pdfs/2019-06-04-acta-complementaria-04-06-19.pdf",
+      "sha256": "dd40817d02a9f3e89e6f2c1ce3060d251ef9e83e13237373b54df9ce620ca2be"
     },
     {
       "id": "0dc2ead3d43c",
